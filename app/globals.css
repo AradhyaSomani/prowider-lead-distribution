@@ -107,6 +107,7 @@ td { overflow-wrap: anywhere; }
 .results ul { padding-left: 1.2rem; }
 summary { width: fit-content; color: var(--green); cursor: pointer; }
 .block { margin-top: 2rem; }
+.block td { overflow-wrap: break-word; }
 .block > h2, .block-head { margin-bottom: 0.4rem; }
 .block-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
 

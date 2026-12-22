@@ -4,7 +4,7 @@ Customers send one enquiry. The system saves it and gives it to exactly three pr
 
 Built with Next.js (App Router, TypeScript), PostgreSQL and plain SQL through `pg`.
 
-- Live demo: _add your Vercel URL here_
+- Live demo: https://prowider-lead-distribution-theta.vercel.app
 - Test tools password: sent with the submission, not stored in this repository
 
 | Page | What it does |
