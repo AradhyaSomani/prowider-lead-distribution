@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: prowider
+      POSTGRES_PASSWORD: prowider
+      POSTGRES_DB: prowider
+    ports: ["5432:5432"]
+    volumes: ["prowider-db:/var/lib/postgresql/data"]
+volumes:
+  prowider-db:
